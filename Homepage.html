@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fresh</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Awesome CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="Homepage.css">
+<script src="homepage-links.js"></script>
+<script src="search-redirect.js"></script>
+<script src="signIn.js"></script>
+</head>
+<body>
+  <!--HeaderBar-->
+<div class="container-fluid bg-white py-2">
+  <div class="d-flex align-items-center justify-content-between">
+    <!-- Logo + Name -->
+      <div class="logo-name d-flex">
+        <img src="flat-design-healthy-food-twitch-banner/fresh-organic-food-natural-label-sticker-logo-design-free-vector.jpg" alt="Logo" class="logo-img">
+  <!-- Heading and Paragraph -->
+        <div class="ms-3">
+          <h1>Fresh</h1>
+        </div>
+      </div>
+    <!-- Search -->
+        <div class="d-flex align-items-center">
+          <input type="text" placeholder="Search.." class="form-control rounded-pill" style="min-width: 550px; border-color: green;">
+          <i class="bi bi-search ms-1"></i>
+        </div>
+
+    <!-- Buttons -->
+        <div class="button d-flex gap-4">
+        <!--Account-->
+          <div class="text-center">
+            <a href="#" id="accountIcon"><i class="bi bi-person-circle  text-dark fs-3"></i></a>
+          </div>
+        <!--wishlist-->
+          <div class="text-center">
+            <a href="#"><i class="bi bi-heart text-dark fs-3"></i></a>
+          </div>
+      <!--cart-->
+          <div class="text-center">
+            <button id="cartIcon" class="btn btn-outline-success position-relative" aria-label="View cart">
+              <i class="bi bi-cart3 fs-3 text-dark"></i>
+              <span id="cartCount" class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">0</span>
+            </button>
+          </div>
+<!-- Cart Modal (single instance for homepage) -->
+<div class="modal fade" id="cartModal" tabindex="-1" aria-labelledby="cartModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="cartModalLabel">Your Cart</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body" id="cartModalBody">
+        <!-- Cart items will be injected here by cart.js -->
+      </div>
+    </div>
+  </div>
+</div>
+        </div>
+  </div>
+</div>
+<!--MenuBar-->
+<nav class="navbar navbar-expand-lg">
+    <div class="container-fluid">
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto mb-2 align-items-lg-center gap-4 me-3 fs-5">
+          <!-- Vegetables -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle  " href="#" id="vegetablesDropdown"><i class="fa-solid fa-carrot"></i> Vegetables </a>
+          </li>
+          <!-- Fruits -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="fruitsDropdown"><i class="fa-solid fa-apple-whole"></i> Fruits </a>
+          </li>
+          <!-- Meat -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="meatDropdown"><i class="fa-solid fa-drumstick-bite"></i> Meat </a>
+          </li>
+          <!-- Millets -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="milletsDropdown"><i class="fa-solid fa-bowl-food"></i> Millets </a>
+          </li>
+          <!-- Dairy Products -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="dairyDropdown"><i class="fa-solid fa-cow"></i> Dairy Products </a>
+          </li>
+          <!-- Optional: Search or CTA -->
+          <li class="nav-item ms-lg-3">
+            <a class="btn btn-sm btn-outline-success" href="#">Shop Now</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+</nav>
+<!--Carousel-->
+<div class="container-fluid">
+  <div id="myCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="1000">
+    <!-- Indicators -->
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1" class="btn btn-dark"></button>
+      <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+      <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="1" aria-label="Slide 4"></button>
+    </div>
+    <!-- Slides -->
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <div class="text-center">
+          <img src="flat-design-healthy-food-twitch-banner/6201586.jpg" alt="Slide 1" class="carousel-img">
+        </div>
+      </div>
+    <div class="carousel-item">
+      <div class="text-center">
+        <img src="flat-design-healthy-food-twitch-banner/top-view-fresh-foods-spices-vegetables-cooking-white-table.jpg" alt="Slide 2" class="carousel-img">
+      </div>
+    </div>
+    <div class="carousel-item">
+      <div class="text-center">
+        <img src="flat-design-healthy-food-twitter-header/6203437.jpg" alt="Slide 3" class="carousel-img">
+      </div>
+    </div>
+    <div class="carousel-item">
+      <div class="text-center">
+        <img src="hand-drawn-style-food-twitch-banner/5795548.jpg" alt="Slide 5" class="carousel-img">
+      </div>
+    </div>
+  </div>
+</div>
+<br>
+<!--Grid Out-->
+<div class="container-fluid " style="background-color:rgb(250, 240, 223);">
+  <div class="row">
+    <div class="col-6">
+      <h2 class="content text-success">ALWAYS FRESH<i class="fa-solid fa-seedling"></i></h2>
+      <p>Our Produce is Sourced from captive farms in a scheduled manner and in such a way that they reach you fresh</p>
+    </div>
+    <div class="col-6">
+      <h2 class="content text-success">100% NATURAL</h2>
+      <p>Our Goal is to provide you with 100% natural farm produce which has grown organically and benefits your health</p>
+    </div>
+  </div>
+  <br><br>
+  <div class="row">
+    <div class="col-6">
+      <h2 class="content text-success">SUPER HEALTH<i class="fa-solid fa-heart-pulse"></i></h2>
+      <p>We have pledged ourselves to provide you with super healthy organic sfood without compromising on thw quantity</p>
+    </div>
+    <div class="col-6">
+      <h2 class="content text-success">PREMIUM QUALITY<i class="fa-solid fa-gem"></i></h2>
+      <p>Every produce coming out of our farms gores through a strict quality control process to ensure a premium quality</p>
+      <br>
+    </div>
+  </div>
+</div>
+<!--Content-->
+  <div class="container-fluid" style="background-color: rgb(250, 240, 223) ;">
+    <div class="container mt-3">
+          <div class="text-center ">
+              <img src="flat-design-healthy-food-twitch-banner/fresh-organic-food-natural-label-sticker-logo-design-free-vector.jpg" alt="Conscious Food Logo" style="max-width:200px;">
+              <h5 class="section-title mt-4" style="color: rgba(49, 2, 2, 0.778);">Our mission is to provide a wholesome, clean label, chemical free and sustainable food choice for all our consumers, offering an alternative to chemically-processed and mass-produced foods.</h5>
+              <h3 class="section-title-button mb-3 rounded-pill">WE BELIEVE IN</h3>
+          </div>
+          <div class="row text-center justify-content-center mt-4">
+              <div class="col-12 col-md-4 belief-block">
+                  <div class="belief-icon">
+                    <img src="flat-design-healthy-food-twitch-banner/image-10.png" alt="">
+                  </div>
+                  <div class="belief-heading text-decoration-underline fs-4" style="color: rgba(49, 2, 2, 0.778);">Chemical &amp; pesticide free food</div>
+                  <div class="belief-desc">
+                      Our products are made from the highest quality natural ingredients, without any artificial colors, flavors, or preservatives.
+                  </div>
+              </div>
+              <div class="col-12 col-md-4 belief-block">
+                  <div class="belief-icon">
+                    <img src="flat-design-healthy-food-twitch-banner/image-4.png" alt="">
+                  </div>
+                  <div class="belief-heading text-decoration-underline fs-4" style="color: rgba(49, 2, 2, 0.778);">Ethical sourcing of premium ingredients</div>
+                  <div class="belief-desc">
+                      All our products are natural, whole and unrefined, &amp; retain more nutrients than conventionally-produced refined food.
+                  </div>
+              </div>
+              <div class="col-12 col-md-4 belief-block">
+                  <div class="belief-icon">
+                    <img src="flat-design-healthy-food-twitch-banner/image-2.png" alt="">
+                  </div>
+                  <div class="belief-heading text-decoration-underline fs-4" style="color: rgba(49, 2, 2, 0.778);">Better for you, better for our planet</div>
+                  <div class="belief-desc">
+                      Our aim is to support small farmers and the farming communities that produce natural food.
+                  </div>
+              </div>
+          </div>
+      </div>
+  </div>
+<!--Carousel Customer reviews-->
+<!-- Customer Testimonials Section -->
+ <div class="mb-0 mt-3 bg-light">
+  <div class="container-fluid" style="background-color: antiquewhite;">
+    <h2 class="text-center mb-4 fw-bold">Customer Testimonials</h2>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-3">
+        <div class="border rounded p-3 h-100">
+          <div class="text-warning mb-2">
+            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+          </div>
+          <p class="mb-2">Taste at optimum Level! I loved the taste! It was neither too sweet nor flavourless! Delightful blend of chocolate & coconut!</p>
+          <h6 class="fw-bold">- ANBAJAGANE R.</h6>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="border rounded p-3 h-100 shadow-sm">
+          <div class="text-warning mb-2">
+            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+          </div>
+          <p class="mb-2">Yummy! Love the chocolate granola. Bits of dark chocolate make it delicious. More cranberries or raisins would make it even better.</p>
+          <h6 class="fw-bold">- ANANYA</h6>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="border rounded p-3 h-100 shadow-sm">
+          <div class="text-warning mb-2">
+            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+          </div>
+          <p class="mb-2">Hello, I like your products. Cookies, Granola, Onion Poha etc. Totally healthy food. Awesome taste!</p>
+          <h6 class="fw-bold">- SHRADHA RAJENDRA</h6>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="border rounded p-3 h-100 shadow-sm">
+          <div class="text-warning mb-2">
+            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+          </div>
+          <p class="mb-2">It is always wonderful ordering from Nourish Organics. Wonderful collection of dry fruits, seeds, and bars. Fresh and healthy!</p>
+          <h6 class="fw-bold">- YUKTI S.</h6>
+      </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Why Fresh Section -->
+<div class="mb-2 h6">
+  <div class="container-fluid" style="background-color: antiquewhite;">
+    <br><br>
+    <h2 class="text-center mb-4 fw-bold fs-1" style="color: rgba(49, 2, 2, 0.778);">Why Fresh....?</h2>
+    <br>
+    <div class="row text-center g-4">
+      <div class="col-6 col-md-2">
+        <i class="fa-solid fa-leaf fs-1" style="color: rgba(80, 24, 24, 0.778);"></i>
+        <p class="mt-2 fs-5">Superfood Ingredients</p>
+      </div>
+      <div class="col-6 col-md-2">
+        <i class="fa-solid fa-ban fs-1" style="color: rgba(80, 24, 24, 0.778);"></i>
+        <p class="mt-2 fs-5">No Refined Sugar</p>
+      </div>
+      <div class="col-6 col-md-2">
+        <i class="fa-solid fa-bottle-droplet fs-1" style="color: rgba(80, 24, 24, 0.778);"></i>
+        <p class="mt-2 fs-5">No Added Flavours</p>
+      </div>
+      <div class="col-6 col-md-2">
+        <i class="fa-solid fa-wheat-awn fs-1" style="color: rgba(80, 24, 24, 0.778);"></i>
+        <p class="mt-2 fs-5">Vegan & Gluten Free</p>
+      </div>
+      <div class="col-6 col-md-2">
+        <i class="fa-solid fa-droplet-slash fs-1" style="color: rgba(80, 24, 24, 0.778)"></i>
+        <p class="mt-2 fs-5">Zero Trans Fat</p>
+      </div>
+      <div class="col-6 col-md-2">
+        <i class="fa-solid fa-vial fs-1" style="color: rgba(80, 24, 24, 0.778);"></i>
+        <p class="mt-2 fs-5">No Added Preservatives</p>
+      </div>
+    </div>
+  </div>
+</div>
+<!--About webiste Footer-->
+<div class="container-fluid footer">
+  <div class="row">
+    <!-- About Us -->
+    <div class="col-md-3">
+      <h6>About Us</h6>
+      <p>We haveturned the wheel full circle at Fresh,<br>
+        by  building a culture that thrives on the principles of health,
+        ecology, fairness and care. From nurturing our soil and crops
+        with unadulterated nourishment to testing each product for
+        250 pesticides, we follow the highest standards of quality and hygiene.</p>
+        <br>
+        <h6>Follow Us..</h6>
+      <div class="social-icons mt-3 d-flex gap-3">
+        <a href="#"><i class="bi bi-facebook text-dark fs-3"></i></a>
+        <a href="#"><i class="bi bi-instagram fs-3"></i></a>
+        <a href="#"><i class="bi bi-linkedin fs-3"></i></a>
+      </div>
+    </div>
+    <!-- Help -->
+    <div class="col-md-3">
+      <h6 class="ms-4 mb-3">Help</h6>
+      <ul>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Return & Cancellation</a></li>
+        <li><a href="#">Terms & Conditions</a></li>
+      </ul>
+    </div>
+    <!-- Shop Now -->
+    <div class="col-md-3">
+      <h6 class="ms-3 mb-3">Shop Now</h6>
+        <ul>
+          <li><a href="#">Vegetables</a></li>
+          <li><a href="#">Fruits</a></li>
+          <li><a href="#">Meat</a></li>
+          <li><a href="#">Millets</a></li>
+          <li><a href="#">Diary Products</a></li>
+        </ul>
+    </div>
+    <!-- Quick Links -->
+    <div class="col-md-3">
+      <h6 class="ms-3 mb-3">Quick Links</h6>
+      <ul>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Products</a></li>
+        <li><a href="#">Career</a></li>
+        <li><a href="#">FAQs</a></li>
+        <li><a href="#">Return & Shipping</a></li>
+        <li><a href="#">Refund Policy</a></li>
+        <li><a href="#">Terms of Service</a></li>
+        <li><a href="#">Track Your Order</a></li>
+      </ul>
+    </div>
+  </div>
+</div>
+<!--Payments-->
+<div class="footer">
+  <div class="payment-icons mt-2 ">
+    <h6>Secure Payments</h6>
+      <img src="https://img.icons8.com/color/48/000000/paytm.png" alt="Paytm" />
+      <img src="https://img.icons8.com/color/48/000000/visa.png" alt="Visa" />
+      <img src="https://img.icons8.com/color/48/000000/mastercard.png" alt="MasterCard" />
+      <img src="https://img.icons8.com/color/48/000000/rupay.png" alt="RuPay" />
+  </div>
+</div>
+
+<!-- Registration/Sign-In Modal -->
+<div class="modal fade" id="signInModal" tabindex="-1" aria-labelledby="signInModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="signInModalLabel">Sign In</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <form>
+
+          <div class="mb-3">
+            <label for="phoneNumberInput" class="form-label">Phone Number</label>
+            <div class="input-group">
+              <span class="input-group-text" id="basic-addon1">+91</span>
+              <input type="tel" class="form-control" id="phoneNumberInput" placeholder="Enter phone number" aria-label="Phone number">
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary w-100 fs-6">Get OTP</button>
+        </form>
+
+        <div class="text-center my-3">
+          <span class="text-muted">OR</span>
+        </div>
+
+        <button class="btn btn-outline-secondary w-100 mb-3" type="button">
+          <i class="fab fa-google me-2"></i>Sign in with Google
+        </button>
+
+        <div class="text-center mt-3">
+          <span>Don't have an account? <a href="#">Register</a></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="cart.js"></script>
+<!-- Bootstrap JS (needed for carousel functionality) -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

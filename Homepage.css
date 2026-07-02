@@ -1,0 +1,110 @@
+
+/* Carousel images same height */
+.carousel-img {
+  height: 400px;
+  width: 100%;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto;
+}
+/* Logo image styles */
+.logo-img {
+  height: 55px;
+  width: auto;
+  object-fit: contain;
+}
+/* Logo image styles */
+.logo-img {
+  height: 50px;
+  width: auto;
+  object-fit: contain;
+}
+.logo-name img {
+  vertical-align: middle;
+}
+.logo-name h1 {
+  font-size: 2rem;
+  font-weight: bold;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  color: #313030;
+  margin-top: 10px;
+}
+/*button*/
+.button {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  margin-top: 10px;
+  margin-right: 20px;
+}
+/*Carousel item transition*/
+.carousel .carousel-item {
+      transition: transform .1s ease-in-out;
+}
+/*Carousel-indicators*/
+.carousel-indicators button {
+    background-color: black;
+    border: 1px solid #fff;
+}
+.carousel-indicators .active {
+    background-color: black;
+    opacity: 1;
+}
+.content{
+  display: flex;
+  justify-content: center;
+  margin-bottom: 15px;
+  margin-top: 20px;
+}
+/*section*/
+.section-title{
+  color:  rgb(106, 78, 29);
+}
+.section-title-button{
+  background-color: rgb(106, 78, 29);
+  color: rgb(250, 240, 223);
+  width: 17%;
+  margin-top: 30px;
+  margin-left: 42%;
+}
+/* Belief blocks: stack vertically and center */
+.belief-block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 1rem;
+}
+/* Icon images size */
+.belief-icon img {
+  width: 180px;
+  height: 200px;
+  object-fit: contain;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+/*row*/
+.row-heading{
+  font-family:'Times New Roman', Times, serif;
+}
+.footer {
+  background-color: #d7b993; /* Similar to the kraft paper texture */
+  padding: 40px 20px;
+  color: #333;
+  font-family: 'Arial', sans-serif;
+}
+.footer h6{
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+.footer a {
+  display: block;
+  color: #333;
+  text-decoration: none;
+  margin-bottom: 8px;
+}
+.footer a:hover {
+  text-decoration: underline;
+}
